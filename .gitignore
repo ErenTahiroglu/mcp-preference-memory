@@ -1,0 +1,24 @@
+# SQLite Database files
+*.db
+*.db-wal
+*.db-shm
+
+# Legacy data & backups
+preferences.json
+*.bak
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/
+.env
+
+# Logs
+*.log
